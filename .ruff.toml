@@ -1,0 +1,9 @@
+[lint]
+# 1. Enable flake8-bugbear (`B`), isort (`I`), flake8-bandit (`S`) and pylint (`PL`) rules.
+extend-select = ["I", "B", "S", "PL"]
+
+# 2. Add ignores here.
+ignore = []
+
+# 3. Avoid trying to fix flake8-bugbear (`B`) violations.
+unfixable = ["B"]
